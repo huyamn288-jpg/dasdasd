@@ -284,7 +284,6 @@ public final class BlackHole {
 		if (t >= 1.0) {
 			// The black hole disappears right at the explosion
 			for (Display.ItemDisplay d : h.displays) d.discard();
-			h.displaysGone = true;
 			h.phase = PH_BOOM;
 			h.phaseAge = 0;
 			h.level.sendParticles(ParticleTypes.EXPLOSION_EMITTER, h.center.x, h.center.y, h.center.z, 6, 6.0, 3.0, 6.0, 0.0);
